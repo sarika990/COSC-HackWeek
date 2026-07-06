@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CGPA Calculator</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <script src="https://kit.fontawesome.com/6d6f6efc67.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🎓 CGPA Calculator</h1>
+<button id="themeBtn">
+🌙 Dark Mode
+</button>
+<button id="resetAll">
+Reset All Data
+</button>
+<p class="subtitle">
+Calculate Semester GPA, Overall CGPA and Predict Future CGPA
+</p>
+
+<div class="card">
+
+<h2>Add Subject</h2>
+
+<div class="input-group">
+
+<input
+type="text"
+id="subject"
+placeholder="Subject Name">
+
+<input
+type="number"
+id="credits"
+placeholder="Credits">
+
+<select id="grade">
+
+<option value="">Select Grade</option>
+
+<option value="10">O</option>
+
+<option value="9">A+</option>
+
+<option value="8">A</option>
+
+<option value="7">B+</option>
+
+<option value="6">B</option>
+
+<option value="5">C</option>
+
+<option value="4">P</option>
+
+<option value="0">F</option>
+
+</select>
+</div>
+
+<div class="card">
+
+<h2>Grade Reference</h2>
+
+<ul>
+
+<li>O = 10</li>
+
+<li>A+ = 9</li>
+
+<li>A = 8</li>
+
+<li>B+ = 7</li>
+
+<li>B = 6</li>
+
+<li>C = 5</li>
+
+<li>P = 4</li>
+
+<li>F = 0</li>
+
+</ul>
+<button id="addSubject">
+Add Subject
+</button>
+
+</div>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Subject</th>
+
+<th>Credits</th>
+
+<th>Grade</th>
+
+<th>Action</th>
+
+</tr>
+
+</thead>
+
+<tbody id="subjectList">
+
+</tbody>
+
+</table>
+
+<button id="calculateGPA" class="primary">
+Calculate GPA
+</button>
+
+<h3>
+Semester GPA :
+<span id="gpaResult">0.00</span>
+</h3>
+
+</div>
+
+<div class="card">
+
+<h2>Running CGPA</h2>
+
+<button id="addSemester">
+Add Semester GPA
+</button>
+
+<h3>
+Current CGPA :
+<span id="cgpaResult">0.00</span>
+</h3>
+
+</div>
+
+<div class="card">
+
+<h2>What If Calculator</h2>
+
+<input
+type="number"
+id="futureSem"
+placeholder="Remaining Semesters">
+
+<input
+type="number"
+id="futureGPA"
+placeholder="Expected GPA">
+
+<button id="predictCGPA">
+Predict CGPA
+</button>
+
+<h3>
+
+Predicted CGPA :
+
+<span id="predictedResult">
+
+0.00
+
+</span>
+
+</h3>
+
+</div>
+
+</div>
+
+<div class="progress">
+
+<div id="progressFill">
+
+0%
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
